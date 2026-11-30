@@ -382,7 +382,7 @@
     },
     {
       "cat": "illustration",
-      "img": "portfolio/illustration/webp/art-20261127-004401.webp",
+      "img": "portfolio/illustration/webp/art-20261130-120242.webp",
       "title": "VTuber-若祈",
       "desc": "精緻插畫"
     },
@@ -541,12 +541,6 @@
       "desc": "精緻插畫"
     },
     {
-      "cat": "illustration",
-      "img": "portfolio/illustration/webp/nato01.webp",
-      "title": "VTuber-鈴木奈兔",
-      "desc": "精緻插畫"
-    },
-    {
       "cat": "stickers",
       "img": "portfolio/stickers/Cry.png",
       "title": "是在哭喔",
@@ -583,8 +577,8 @@
     },
     {
       "cat": "illustration",
-      "img": "portfolio/illustration/webp/art-20261130-120242.webp",
-      "title": "VTuber-若祈",
+      "img": "portfolio/illustration/webp/nato01.webp",
+      "title": "VTuber-鈴木奈兔",
       "desc": "精緻插畫"
     }
   ]
