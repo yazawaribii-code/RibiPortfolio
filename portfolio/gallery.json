@@ -2,6 +2,12 @@
   "version": 1,
   "items": [
     {
+      "cat": "illustration",
+      "img": "portfolio/illustration/webp/art-20261130-123430.webp",
+      "title": "三貓幫",
+      "desc": "背後靈、淺夏柒柒、幻雨悠希"
+    },
+    {
       "cat": "chibi",
       "img": "portfolio/Chibi/webp/tootoo_aiscream-20261127-122611.webp",
       "title": "VTuber-兔兔ぴょんちゃん",
