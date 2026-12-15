@@ -195,6 +195,12 @@
     },
     {
       "cat": "Profile",
+      "img": "portfolio/Profile/webp/6mo.webp",
+      "title": "實況主-六茉",
+      "desc": "驚喜包頭貼"
+    },
+    {
+      "cat": "Profile",
       "img": "portfolio/Profile/webp/Limi01.webp",
       "title": "VTuber-黎汨Limi",
       "desc": "驚喜包頭貼"
@@ -209,12 +215,6 @@
       "cat": "Profile",
       "img": "portfolio/Profile/webp/Loopy03.webp",
       "title": "VTuber-鮪魚小貓蛋餅",
-      "desc": "驚喜包頭貼"
-    },
-    {
-      "cat": "Profile",
-      "img": "portfolio/Profile/webp/6mo.webp",
-      "title": "實況主-六茉",
       "desc": "驚喜包頭貼"
     },
     {
