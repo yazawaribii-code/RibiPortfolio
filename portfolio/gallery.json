@@ -2,6 +2,12 @@
   "version": 1,
   "items": [
     {
+      "cat": "Profile",
+      "img": "portfolio/Profile/webp/2026_BG02_WTM-20261216-003009.webp",
+      "title": "北極兔",
+      "desc": "驚喜包頭貼"
+    },
+    {
       "cat": "illustration",
       "img": "portfolio/illustration/webp/U12--20261212-175505.webp",
       "title": "雙人委託",
